@@ -66,3 +66,5 @@ Allow: /
 
 User-agent: meta-externalfetcher
 Allow: /
+
+Sitemap: https://akihiro-shimizu-author.github.io/sitemap.xml
