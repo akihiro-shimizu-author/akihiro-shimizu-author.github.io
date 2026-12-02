@@ -1,5 +1,68 @@
+# Allow all standards-compliant crawlers unless a more specific rule below applies.
+User-agent: *
+Allow: /
+
+# OpenAI search
 User-agent: OAI-SearchBot
 Allow: /
 
+# Google Search and Gemini-related use
 User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft / Bing / Copilot search
+User-agent: Bingbot
+Allow: /
+
+# Anthropic / Claude search and user-requested fetches
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity search and user-requested fetches
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Mistral search and user-requested fetches
+User-agent: MistralAI-Index
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+# DuckDuckGo AI-assisted answers
+User-agent: DuckAssistBot
+Allow: /
+
+# You.com search
+User-agent: YouBot
+Allow: /
+
+# Amazon / Alexa search and user-requested fetches
+User-agent: Amzn-SearchBot
+Allow: /
+
+User-agent: Amzn-User
+Allow: /
+
+# Apple Search / Siri / Apple Intelligence context
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI search/indexing
+User-agent: meta-webindexer
+Allow: /
+
+User-agent: meta-externalfetcher
 Allow: /
